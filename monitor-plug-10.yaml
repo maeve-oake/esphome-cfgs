@@ -1,0 +1,6 @@
+substitutions:
+  name: monitor-plug-10
+  friendly_name: Monitor plug 10
+
+packages:
+  device: !include devices/monitor-plug.yaml
